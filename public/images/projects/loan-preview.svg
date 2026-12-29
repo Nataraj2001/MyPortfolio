@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B19"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="18" fill="url(#bg2)"/>
+  <g opacity="0.12" stroke="#64748B" stroke-width="1">
+    <path d="M0 90H800M0 180H800M0 270H800M0 360H800"/>
+    <path d="M160 0V450M320 0V450M480 0V450M640 0V450"/>
+  </g>
+  <!-- Browser Chrome -->
+  <rect x="44" y="36" width="712" height="378" rx="14" fill="#0B1224" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="36" width="712" height="42" rx="14" fill="#111A33"/>
+  <circle cx="72" cy="57" r="5" fill="#EF4444" opacity="0.8"/>
+  <circle cx="90" cy="57" r="5" fill="#F59E0B" opacity="0.8"/>
+  <circle cx="108" cy="57" r="5" fill="#10B981" opacity="0.8"/>
+  <rect x="255" y="48" width="290" height="18" rx="9" fill="#1E293B"/>
+  <text x="400" y="61" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10">Loan Management System • RBAC &amp; Workflow</text>
+
+  <!-- Sidebar -->
+  <rect x="64" y="96" width="164" height="296" rx="10" fill="#0F172A" stroke="#1E293B"/>
+  <rect x="80" y="114" width="132" height="28" rx="6" fill="url(#bar)" opacity="0.9"/>
+  <text x="146" y="132" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="11" font-weight="600">RBAC Dashboard</text>
+  <rect x="80" y="154" width="132" height="24" rx="5" fill="#172036"/>
+  <text x="92" y="170" fill="#CBD5E1" font-family="sans-serif" font-size="10">Loan Workflows</text>
+  <rect x="80" y="186" width="132" height="24" rx="5" fill="#172036"/>
+  <text x="92" y="202" fill="#CBD5E1" font-family="sans-serif" font-size="10">Employee Directory</text>
+  <rect x="80" y="218" width="132" height="24" rx="5" fill="#172036"/>
+  <text x="92" y="234" fill="#CBD5E1" font-family="sans-serif" font-size="10">Ticket Tracking</text>
+  <rect x="80" y="250" width="132" height="24" rx="5" fill="#172036"/>
+  <text x="92" y="266" fill="#CBD5E1" font-family="sans-serif" font-size="10">Reports &amp; Audit</text>
+
+  <rect x="80" y="324" width="132" height="52" rx="8" fill="#131C33" stroke="#6366F1" stroke-opacity="0.45"/>
+  <text x="92" y="344" fill="#A5B4FC" font-family="monospace" font-size="9.5">First-Login Guard</text>
+  <text x="92" y="362" fill="#94A3B8" font-family="sans-serif" font-size="9">Password Reset Policy</text>
+
+  <!-- Main Dashboard Area -->
+  <rect x="246" y="96" width="490" height="92" rx="10" fill="#0F172A" stroke="#1E293B"/>
+  <rect x="264" y="114" width="142" height="56" rx="8" fill="#131E38" stroke="#3B82F6" stroke-opacity="0.4"/>
+  <text x="278" y="136" fill="#93C5FD" font-family="sans-serif" font-size="10">Role-Based Access</text>
+  <text x="278" y="156" fill="#F8FAFC" font-family="monospace" font-size="12" font-weight="700">ADMIN / EMP</text>
+
+  <rect x="420" y="114" width="142" height="56" rx="8" fill="#131E38" stroke="#8B5CF6" stroke-opacity="0.4"/>
+  <text x="434" y="136" fill="#C4B5FD" font-family="sans-serif" font-size="10">REST + MySQL</text>
+  <text x="434" y="156" fill="#F8FAFC" font-family="monospace" font-size="12" font-weight="700">Spring Boot</text>
+
+  <rect x="576" y="114" width="142" height="56" rx="8" fill="#131E38" stroke="#10B981" stroke-opacity="0.4"/>
+  <text x="590" y="136" fill="#6EE7B7" font-family="sans-serif" font-size="10">Ticket Queue</text>
+  <text x="590" y="156" fill="#F8FAFC" font-family="monospace" font-size="12" font-weight="700">Live Tracking</text>
+
+  <!-- Table Card -->
+  <rect x="246" y="206" width="490" height="186" rx="10" fill="#0F172A" stroke="#1E293B"/>
+  <text x="266" y="232" fill="#E2E8F0" font-family="sans-serif" font-size="13" font-weight="600">Loan Application &amp; Ticket Pipeline</text>
+  <rect x="266" y="248" width="450" height="28" rx="6" fill="#172036"/>
+  <text x="282" y="266" fill="#94A3B8" font-family="monospace" font-size="10">WORKFLOW MODULE</text>
+  <text x="480" y="266" fill="#94A3B8" font-family="monospace" font-size="10">ROLE</text>
+  <text x="615" y="266" fill="#94A3B8" font-family="monospace" font-size="10">STATE</text>
+
+  <line x1="266" y1="306" x2="716" y2="306" stroke="#1E293B"/>
+  <text x="282" y="296" fill="#E2E8F0" font-family="sans-serif" font-size="11">Loan Approval &amp; Disbursement</text>
+  <text x="480" y="296" fill="#93C5FD" font-family="monospace" font-size="10">Manager</text>
+  <rect x="615" y="284" width="66" height="18" rx="9" fill="#064E3B"/>
+  <text x="648" y="296" text-anchor="middle" fill="#34D399" font-family="monospace" font-size="9">Verified</text>
+
+  <line x1="266" y1="338" x2="716" y2="338" stroke="#1E293B"/>
+  <text x="282" y="328" fill="#E2E8F0" font-family="sans-serif" font-size="11">Employee Onboarding &amp; Access</text>
+  <text x="480" y="328" fill="#C4B5FD" font-family="monospace" font-size="10">Admin</text>
+  <rect x="615" y="316" width="66" height="18" rx="9" fill="#1E1B4B"/>
+  <text x="648" y="328" text-anchor="middle" fill="#A5B4FC" font-family="monospace" font-size="9">RBAC Active</text>
+
+  <text x="282" y="362" fill="#E2E8F0" font-family="sans-serif" font-size="11">Support Ticket Resolution</text>
+  <text x="480" y="362" fill="#93C5FD" font-family="monospace" font-size="10">Employee</text>
+  <rect x="615" y="350" width="66" height="18" rx="9" fill="#172554"/>
+  <text x="648" y="362" text-anchor="middle" fill="#60A5FA" font-family="monospace" font-size="9">Tracked</text>
+</svg>

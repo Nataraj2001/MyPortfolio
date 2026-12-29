@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B19"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="18" fill="url(#bg)"/>
+  <g opacity="0.14" stroke="#64748B" stroke-width="1">
+    <path d="M0 90H800M0 180H800M0 270H800M0 360H800"/>
+    <path d="M160 0V450M320 0V450M480 0V450M640 0V450"/>
+  </g>
+  <circle cx="640" cy="110" r="140" fill="url(#glow)"/>
+  <!-- App Window -->
+  <rect x="44" y="36" width="712" height="378" rx="14" fill="#0B1224" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="44" y="36" width="712" height="42" rx="14" fill="#111A33"/>
+  <circle cx="72" cy="57" r="5" fill="#EF4444" opacity="0.8"/>
+  <circle cx="90" cy="57" r="5" fill="#F59E0B" opacity="0.8"/>
+  <circle cx="108" cy="57" r="5" fill="#10B981" opacity="0.8"/>
+  <rect x="260" y="48" width="280" height="18" rx="9" fill="#1E293B"/>
+  <text x="400" y="61" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10">SPM • Microservices &amp; Telecom Site Ops</text>
+
+  <!-- Left Microservices Topology -->
+  <rect x="68" y="100" width="276" height="290" rx="12" fill="#0F172A" stroke="#1E293B"/>
+  <text x="86" y="126" fill="#E2E8F0" font-family="sans-serif" font-size="13" font-weight="600">Service Mesh &amp; Feign Flow</text>
+  <rect x="86" y="144" width="240" height="44" rx="8" fill="#13203D" stroke="#3B82F6" stroke-opacity="0.5"/>
+  <circle cx="108" cy="166" r="7" fill="#3B82F6"/>
+  <text x="125" y="164" fill="#F8FAFC" font-family="monospace" font-size="11">API Gateway / Spring Boot</text>
+  <text x="125" y="178" fill="#93C5FD" font-family="monospace" font-size="9">REST Endpoints • Auth Filter</text>
+
+  <path d="M206 188V214" stroke="#6366F1" stroke-width="2" stroke-dasharray="4 3"/>
+  <rect x="86" y="214" width="112" height="58" rx="8" fill="#171E38" stroke="#6366F1" stroke-opacity="0.6"/>
+  <text x="142" y="238" text-anchor="middle" fill="#F1F5F9" font-family="monospace" font-size="10">Site Service</text>
+  <text x="142" y="255" text-anchor="middle" fill="#A5B4FC" font-family="monospace" font-size="9">Feign Client</text>
+
+  <rect x="214" y="214" width="112" height="58" rx="8" fill="#171E38" stroke="#8B5CF6" stroke-opacity="0.6"/>
+  <text x="270" y="238" text-anchor="middle" fill="#F1F5F9" font-family="monospace" font-size="10">Workflow API</text>
+  <text x="270" y="255" text-anchor="middle" fill="#C4B5FD" font-family="monospace" font-size="9">Spring Boot</text>
+
+  <path d="M142 272V298M270 272V298" stroke="#8B5CF6" stroke-width="2" stroke-dasharray="4 3"/>
+  <rect x="86" y="298" width="240" height="72" rx="8" fill="#0B1325" stroke="#10B981" stroke-opacity="0.45"/>
+  <text x="104" y="322" fill="#34D399" font-family="monospace" font-size="11" font-weight="600">SQL Query Optimization</text>
+  <text x="104" y="340" fill="#CBD5E1" font-family="sans-serif" font-size="10.5">Hibernate + Indexed SQL Queries</text>
+  <rect x="104" y="350" width="150" height="8" rx="4" fill="#1E293B"/>
+  <rect x="104" y="350" width="108" height="8" rx="4" fill="#10B981"/>
+  <text x="262" y="358" fill="#34D399" font-family="monospace" font-size="10">-30% latency</text>
+
+  <!-- Right KPI & Pipeline Panel -->
+  <rect x="364" y="100" width="368" height="136" rx="12" fill="#0F172A" stroke="#1E293B"/>
+  <text x="384" y="126" fill="#E2E8F0" font-family="sans-serif" font-size="13" font-weight="600">Telecom Site Operations Overview</text>
+  <rect x="384" y="144" width="102" height="72" rx="8" fill="#131D36" stroke="#1E293B"/>
+  <text x="398" y="172" fill="#60A5FA" font-family="sans-serif" font-size="19" font-weight="700">-30%</text>
+  <text x="398" y="192" fill="#94A3B8" font-family="sans-serif" font-size="10">Retrieval Time</text>
+
+  <rect x="498" y="144" width="102" height="72" rx="8" fill="#131D36" stroke="#1E293B"/>
+  <text x="512" y="172" fill="#A78BFA" font-family="sans-serif" font-size="18" font-weight="700">REST</text>
+  <text x="512" y="192" fill="#94A3B8" font-family="sans-serif" font-size="10">Spring Microservices</text>
+
+  <rect x="612" y="144" width="102" height="72" rx="8" fill="#131D36" stroke="#1E293B"/>
+  <text x="626" y="172" fill="#34D399" font-family="sans-serif" font-size="18" font-weight="700">CI/CD</text>
+  <text x="626" y="192" fill="#94A3B8" font-family="sans-serif" font-size="10">Jenkins &amp; JUnit</text>
+
+  <!-- Bottom Right CI/CD Pipeline Card -->
+  <rect x="364" y="254" width="368" height="136" rx="12" fill="#0F172A" stroke="#1E293B"/>
+  <text x="384" y="280" fill="#E2E8F0" font-family="sans-serif" font-size="13" font-weight="600">Automated Build &amp; Release Pipeline</text>
+  <rect x="384" y="302" width="72" height="34" rx="7" fill="#172554" stroke="#3B82F6"/>
+  <text x="420" y="323" text-anchor="middle" fill="#DBEAFE" font-family="monospace" font-size="10">Git</text>
+  <path d="M456 319H474" stroke="#64748B" stroke-width="2"/>
+  <rect x="474" y="302" width="76" height="34" rx="7" fill="#1E1B4B" stroke="#6366F1"/>
+  <text x="512" y="323" text-anchor="middle" fill="#E0E7FF" font-family="monospace" font-size="10">Maven</text>
+  <path d="M550 319H568" stroke="#64748B" stroke-width="2"/>
+  <rect x="568" y="302" width="76" height="34" rx="7" fill="#2E1065" stroke="#8B5CF6"/>
+  <text x="606" y="323" text-anchor="middle" fill="#EDE9FE" font-family="monospace" font-size="10">JUnit</text>
+  <path d="M644 319H662" stroke="#64748B" stroke-width="2"/>
+  <rect x="662" y="302" width="52" height="34" rx="7" fill="#064E3B" stroke="#10B981"/>
+  <text x="688" y="323" text-anchor="middle" fill="#D1FAE5" font-family="monospace" font-size="10">Deploy</text>
+  <text x="384" y="366" fill="#64748B" font-family="monospace" font-size="10">Jenkins Automated Pipeline • Telecom Domain Enterprise Module</text>
+</svg>
