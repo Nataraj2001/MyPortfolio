@@ -1,81 +1,247 @@
-# Nataraj Lakkundi — Java Full Stack Developer Portfolio
+# Nataraj Lakkundi 
 
-A modern, responsive personal portfolio built with **Next.js (App Router)**, **React**, **TypeScript**, **Tailwind CSS**, **Framer Motion**, and **Lucide React**, designed for production deployment on **Vercel**.
+A modern, responsive and interactive personal portfolio website showcasing my professional experience, technical skills, projects and achievements as a Java Full Stack Developer.
 
----
+Designed with a premium UI, smooth animations and a mobile-first approach to provide a seamless experience across desktop, laptop, tablet and mobile devices.
 
-## Features
+## 🌐 Live Demo
 
-- **7 Structured Sections**: Home, About, Experience, Projects, Skills, Education (with Key Highlights), and Contact.
-- **Sticky Navigation & Scroll-Spy**: Active section highlighting via `IntersectionObserver` plus accessible mobile drawer.
-- **Configurable Personal & Career Data**: Update Brillio joining/last-working dates, contact info, LinkedIn/GitHub URLs, and project links in `src/config/portfolio.ts` or via `.env.local` without editing UI components.
-- **Real Contact Form Backend (`/api/contact`)**: Validates inputs, blocks spam via honeypot, and delivers messages via **Resend** or **SMTP (`nodemailer`)**. Never fakes a success state when unconfigured.
-- **Safe Resume Download (`/api/resume`)**: Streams your PDF from `public/resume/Nataraj_Lakkundi_Resume.pdf` (or redirects to `NEXT_PUBLIC_RESUME_URL`), with a clean status dialog if no PDF has been uploaded yet.
-- **SEO & Production Polish**: Dynamic Open Graph image (`/opengraph-image`), `robots.txt`, `sitemap.xml`, custom SVG favicon, loading state, and custom 404 page.
+**Portfolio:** [Add Your Vercel Deployment URL]
 
----
+## 👨‍💻 About Me
 
-## 1. Local Setup
+Hi, I'm **Nataraj Lakkundi**, a Java Full Stack Developer with 1.6 years of professional experience at Brillio.
 
-1. **Install dependencies**:
-   ```bash
-   npm install
-   ```
-   *(If npm reports an ESLint peer-dependency conflict on your system, run `npm install --legacy-peer-deps`.)*
+I specialize in building scalable web applications, RESTful APIs and responsive user interfaces using Java, Spring Boot and React.js.
 
-2. **Create your local environment file**:
-   ```bash
-   cp .env.example .env.local
-   ```
-   Fill in any values you want to configure (Brillio dates, email, phone, LinkedIn, GitHub, project repo/demo links, and either `RESEND_API_KEY` + `CONTACT_TO_EMAIL` or SMTP settings).
+My experience includes backend development, frontend integration, microservices architecture, database optimization and CI/CD practices.
 
-3. **Upload your Resume PDF**:
-   Place your latest resume PDF at:
-   ```text
-   public/resume/Nataraj_Lakkundi_Resume.pdf
-   ```
-   *(Alternatively, set `NEXT_PUBLIC_RESUME_URL` in `.env.local`.)*
+I'm currently open to new opportunities as a Java Full Stack Developer, Full Stack Developer or Software Engineer.
 
-4. **Run the development server**:
-   ```bash
-   npm run dev
-   ```
-   Open [http://localhost:3000](http://localhost:3000) in your browser.
+## ✨ Features
 
-5. **Verify TypeScript, ESLint, and Production Build**:
-   ```bash
-   npx tsc --noEmit
-   npm run lint
-   npm run build
-   ```
+- Modern and premium user interface.
+- Fully responsive design across all devices.
+- Interactive hero section with animated typography.
+- Smooth scrolling and scroll-triggered animations.
+- Professional About Me section.
+- Work experience and career timeline.
+- Featured projects with technology descriptions.
+- Technical skills categorized by domain.
+- Education and achievements section.
+- Downloadable resume.
+- Contact section with social media links.
+- Interactive project cards and hover effects.
+- SEO-friendly structure.
+- Optimized performance and accessibility.
+- Mobile-friendly navigation.
 
----
+## 🛠️ Tech Stack
 
-## 2. GitHub Repository Setup
+### Frontend
+- Next.js
+- React.js
+- TypeScript
+- Tailwind CSS
 
-```bash
-git init
-git add .
-git commit -m "feat: build Java Full Stack Developer portfolio"
-git branch -M main
-git remote add origin https://github.com/<your-username>/<your-repo-name>.git
-git push -u origin main
+### Animations & UI
+- Framer Motion
+- Lucide React
+- CSS Animations
+
+### Deployment & Tools
+- Git
+- GitHub
+- Vercel
+- VS Code
+- Google Antigravity
+
+## 💼 Professional Experience
+
+**Brillio | Associate Engineer**
+
+**Experience:** 1.6 Years
+
+**Project:** Site Project Management (SPM)
+
+**Domain:** Telecom
+
+### Key Contributions
+
+- Developed and maintained RESTful APIs using Java and Spring Boot.
+- Optimized SQL queries and backend logic, reducing data retrieval time by 30%.
+- Integrated microservices using Feign Client.
+- Contributed to CI/CD pipelines and automated testing using Jenkins, Git and JUnit.
+- Participated in Agile development activities and production releases.
+
+## 🚀 Featured Projects
+
+### 1. Site Project Management (SPM)
+
+An enterprise-level telecom application supporting site project management operations.
+
+**Technologies:** Java, Spring Boot, Hibernate, SQL, Microservices, Feign Client, Jenkins and JUnit.
+
+**Key Contributions:**
+- Backend API development.
+- Database query optimization.
+- Microservice integration.
+- Automated testing and CI/CD support.
+
+### 2. Loan Management System
+
+A full-stack web application designed to support loan management workflows and employee operations.
+
+**Technologies:** Java, Spring Boot, React.js, MySQL, REST APIs and Maven.
+
+**Key Features:**
+- Authentication and authorization.
+- Role-Based Access Control (RBAC).
+- Employee management.
+- Dashboard and reporting.
+- Ticket management.
+- Responsive user interface.
+
+## 📁 Project Structure
+
+```text
+personal-portfolio/
+│
+├── public/
+│   ├── images/
+│   ├── icons/
+│   └── resume/
+│
+├── src/
+│   ├── app/
+│   ├── components/
+│   ├── sections/
+│   ├── styles/
+│   └── lib/
+│
+├── .env.example
+├── .gitignore
+├── package.json
+├── package-lock.json
+├── tsconfig.json
+├── next.config.ts
+├── README.md
+└── ...
 ```
 
-> Never commit `.env.local` or secret API keys. `.gitignore` excludes `.env*` files by default.
+*Note: The structure above is illustrative. Adjust it to match the actual project structure.*
+
+## ⚙️ Getting Started
+
+Follow these instructions to run the project locally.
+
+### Prerequisites
+
+Make sure you have installed:
+
+- Node.js (LTS version)
+- npm
+- Git
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd personal-portfolio
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure Environment Variables
+
+Create a `.env.local` file in the root directory if your project requires environment variables.
+
+Refer to `.env.example` for the required configuration.
+
+Never commit API keys, passwords or private credentials.
+
+### 5. Start the Development Server
+
+```bash
+npm run dev
+```
+
+Open the following URL in your browser:
+
+```text
+http://localhost:3000
+```
+
+### 6. Build for Production
+
+```bash
+npm run build
+```
+
+### 7. Run Production Build Locally
+
+```bash
+npm run start
+```
+
+## 📱 Responsive Compatibility
+
+The portfolio is designed to work across:
+
+- Desktop computers.
+- Windows and Mac laptops.
+- Tablets and iPads.
+- Android smartphones.
+- iPhones.
+
+## ☁️ Deployment
+
+This portfolio is deployed using **Vercel**.
+
+Deployment steps:
+
+1. Push the project to GitHub.
+2. Log in to Vercel.
+3. Import the GitHub repository.
+4. Configure environment variables if required.
+5. Click Deploy.
+6. Access the live portfolio using your Vercel URL.
+
+**Deployment Platform:** [Vercel](https://vercel.com/)
+
+## 📬 Contact
+
+**Nataraj Lakkundi**
+
+- Email: natarajlakkundi2027@gmail.com
+- LinkedIn: 
+- GitHub: 
+- Portfolio:
+- Location: Bangalore, India
+
+I'm open to opportunities in:
+
+- Java Full Stack Development
+- Full Stack Development
+- Backend Development
+- React.js Development
+- Software Engineering
+
+## 📄 License
+
+This project is created for personal portfolio and professional showcasing purposes.
 
 ---
 
-## 3. Vercel Deployment
+⭐ If you find this project interesting, feel free to explore the repository.
 
-1. Go to [vercel.com/new](https://vercel.com/new) and sign in with GitHub.
-2. Import your `<your-repo-name>` repository (Vercel automatically detects **Next.js**).
-3. Under **Environment Variables**, add:
-   - `NEXT_PUBLIC_SITE_URL` (your production Vercel URL, e.g. `https://nataraj-lakkundi.vercel.app`)
-   - `NEXT_PUBLIC_BRILLIO_START_DATE` and `NEXT_PUBLIC_BRILLIO_END_DATE`
-   - `NEXT_PUBLIC_CONTACT_EMAIL`, `NEXT_PUBLIC_CONTACT_PHONE`
-   - `NEXT_PUBLIC_LINKEDIN_URL`, `NEXT_PUBLIC_GITHUB_URL`
-   - Optional project links: `NEXT_PUBLIC_SPM_GITHUB_URL`, `NEXT_PUBLIC_SPM_DEMO_URL`, `NEXT_PUBLIC_LOAN_GITHUB_URL`, `NEXT_PUBLIC_LOAN_DEMO_URL`
-   - Contact email delivery (server-only): `RESEND_API_KEY`, `CONTACT_FROM_EMAIL`, `CONTACT_TO_EMAIL` (or `SMTP_HOST`, `SMTP_PORT`, `SMTP_SECURE`, `SMTP_USER`, `SMTP_PASS`, `CONTACT_TO_EMAIL`)
-4. Click **Deploy**.
-5. After deployment, verify the live URL, test the contact form, and confirm the resume download works.
+**Built with passion by Nataraj Lakkundi.**
